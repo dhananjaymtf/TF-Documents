@@ -1,3 +1,5 @@
+## TF2511202610	Contribution Intelligence Engine: From fixed activity-based points system to an intelligent contribution-based points economy [ML]
+
 # Authenticity-Weighted Daily Points Pool: Technical Design
 
 Dec 6, 2026&#32;
